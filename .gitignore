@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+robot_env/           # <--- IMPORTANT: This ignores your custom-named virtual environment
+*.egg-info/
+.ipynb_checkpoints
+.vscode/
+# Image folder
+images/
